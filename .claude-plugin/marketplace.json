@@ -1,0 +1,8 @@
+{
+  "name": "wbiztool-plugins",
+  "description": "WbizTool's Claude Code plugin: WhatsApp and Telegram messages through the WbizTool MCP server.",
+  "owner": { "name": "WbizTool", "url": "https://wbiztool.com/" },
+  "plugins": [
+    { "name": "wbiztool", "source": "./", "description": "WhatsApp and Telegram messages, inbox chats and reminders through mcp.wbiztool.com" }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "wbiztool",
+  "version": "1.0.0",
+  "description": "Send WhatsApp and Telegram messages from your own number, answer your WbizTool inbox chats and manage reminders from Claude Code, always after a preview.",
+  "author": {
+    "name": "WbizTool",
+    "url": "https://wbiztool.com/"
+  },
+  "homepage": "https://wbiztool.com/docs/mcp/",
+  "repository": "https://github.com/wbiztool/claude-code-wbiztool",
+  "license": "MIT",
+  "keywords": [
+    "whatsapp",
+    "telegram",
+    "mcp",
+    "messaging",
+    "inbox"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://wbiztool.com/docs/mcp/",
+  "supportUrl": "https://wbiztool.com/contact-us/",
+  "privacyPolicyUrl": "https://wbiztool.com/privacy-policy/",
+  "termsOfServiceUrl": "https://wbiztool.com/terms/"
+}
